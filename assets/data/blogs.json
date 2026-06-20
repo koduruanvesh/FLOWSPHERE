@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Scaling Agentic AI Workflows in Enterprise Systems",
+    "category": "Engineering",
+    "readTime": "6 min read",
+    "date": "June 18, 2026",
+    "excerpt": "Discover how FlowSphere AI structures and optimizes multi-agent task orchestration across distributed cloud databases.",
+    "imageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Predictive Project Management: Beyond Agile",
+    "category": "Productivity",
+    "readTime": "4 min read",
+    "date": "June 15, 2026",
+    "excerpt": "How predictive modeling and machine learning are replacing traditional milestone tracking in high-velocity startups.",
+    "imageUrl": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Designing Intuitive UX for AI-Powered Software",
+    "category": "Design",
+    "readTime": "8 min read",
+    "date": "June 10, 2026",
+    "excerpt": "An in-depth look at visual design patterns, user agency, and feedback loops for building trusted AI coworker dashboards.",
+    "imageUrl": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80"
+  }
+]

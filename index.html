@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FlowSphere AI is an enterprise-grade AI-powered workflow and project management system tailored for high-growth startups and modern enterprises.">
+  <title>FlowSphere AI | Enterprise AI Workflows & Project Management</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%236366F1%22/><circle cx=%2250%22 cy=%2250%22 r=%2225%22 fill=%22white%22/></svg>">
+</head>
+<body class="dark-theme">
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Enterprise Header / Navbar -->
+  <header class="site-header" role="banner">
+    <div class="container navbar-container">
+      <a href="#" class="logo-link" aria-label="FlowSphere AI Home">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+          <circle cx="16" cy="16" r="8" fill="white"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#6366F1"/>
+              <stop offset="1" stop-color="#EC4899"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">FlowSphere<span class="text-accent">AI</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="main-nav" role="navigation" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#dashboard-preview" class="nav-link">Platform</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#blog" class="nav-link">Resources</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Actions (Theme, Demo, Hamburger) -->
+      <div class="header-actions">
+        <!-- Theme Toggle Switcher -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Switch to Light Theme" title="Toggle Light/Dark Theme">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-outline btn-demo hide-mobile">Book Demo</a>
+        <a href="#pricing" class="btn btn-primary hide-mobile">Free Trial</a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle Navigation Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Dropdown Navigation -->
+  <nav id="mobile-nav" class="mobile-nav-panel" aria-label="Mobile Navigation" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="#features" class="mobile-nav-link">Features</a></li>
+      <li><a href="#dashboard-preview" class="mobile-nav-link">Platform</a></li>
+      <li><a href="#pricing" class="mobile-nav-link">Pricing</a></li>
+      <li><a href="#testimonials" class="mobile-nav-link">Testimonials</a></li>
+      <li><a href="#blog" class="mobile-nav-link">Resources</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      <li class="mobile-cta-group">
+        <a href="#contact" class="btn btn-outline mobile-btn">Book Demo</a>
+        <a href="#pricing" class="btn btn-primary mobile-btn">Start Free Trial</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Content Area -->
+  <main id="main-content" role="main">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" aria-label="FlowSphere AI Hero">
+      <div class="hero-bg-glows" aria-hidden="true">
+        <div class="glow-1"></div>
+        <div class="glow-2"></div>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-text-content">
+          <div class="badge-glow animated-fade-in">
+            <span class="badge-pulse"></span>
+            <span>Next-Gen Workflow Automation</span>
+          </div>
+          <h1 class="hero-title animated-fade-in">
+            Orchestrate Your Enterprise Productivity with <span class="gradient-text">FlowSphere AI</span>
+          </h1>
+          <p class="hero-subtitle animated-fade-in">
+            Supercharge your startup or enterprise operations using unified agentic workflows, predictive resource allocation, and automated task tracking in one collaborative platform.
+          </p>
+          <div class="hero-cta-group animated-fade-in">
+            <a href="#pricing" class="btn btn-primary btn-lg">Start Free Trial</a>
+            <a href="#contact" class="btn btn-secondary btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+              Book Custom Demo
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual-content animated-scale-up">
+          <div class="hero-visual-card glass-panel">
+            <div class="visual-header">
+              <div class="window-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <div class="window-title">FlowSphere AI Workflow Canvas</div>
+            </div>
+            <div class="visual-img-container">
+              <img src="assets/images/hero-dashboard.png" alt="Interactive FlowSphere AI platform interface displaying visual workflow builder nodes and project statistics charts" class="hero-mockup-img" loading="eager">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Counters Section -->
+      <div class="hero-counters-bar">
+        <div class="container counters-grid">
+          <div class="counter-item">
+            <div class="counter-number gradient-text" data-target="99.9">0</div>
+            <div class="counter-label">System Uptime SLA</div>
+          </div>
+          <div class="counter-item">
+            <div class="counter-number gradient-text" data-target="15">0</div>
+            <div class="counter-label">Active Workspaces</div>
+          </div>
+          <div class="counter-item">
+            <div class="counter-number gradient-text" data-target="2.8">0</div>
+            <div class="counter-label">Automations Run</div>
+          </div>
+          <div class="counter-item">
+            <div class="counter-number gradient-text" data-target="40">0</div>
+            <div class="counter-label">Productivity Gain</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI FEATURES SECTION -->
+    <section id="features" class="features-section" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 id="features-heading" class="section-title">Engineered for Advanced Operations</h2>
+          <p class="section-subtitle">Harness modular AI primitives designed to automate the heavy lifting of modern product delivery.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1 -->
+          <article class="feature-card glass-card hover-glow" tabindex="0">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">AI Task Prioritization</h3>
+            <p class="feature-desc">Dynamic algorithms sort backlog tickets based on developer velocity, urgency, and dependency blockers.</p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="feature-card glass-card hover-glow" tabindex="0">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Smart Team Collaboration</h3>
+            <p class="feature-desc">Context-aware task sharing, automated Slack syncs, and intelligent peer assignment notifications.</p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="feature-card glass-card hover-glow" tabindex="0">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Predictive Analytics Dashboard</h3>
+            <p class="feature-desc">Forecast project bottlenecks, resource overflows, and sprint completion dates with 95% accuracy.</p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="feature-card glass-card hover-glow" tabindex="0">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </div>
+            <h3 class="feature-title">Automated Workflow Builder</h3>
+            <p class="feature-desc">Create triggered steps and visual flowchart automations between 300+ connected third-party SaaS APIs.</p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="feature-card glass-card hover-glow" tabindex="0">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">Real-Time Project Tracking</h3>
+            <p class="feature-desc">Interactive live progress alerts, team calendars, dynamic Gantt models, and smart project histories.</p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="feature-card glass-card hover-glow" tabindex="0">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">AI Report Generation</h3>
+            <p class="feature-desc">Generate audit-ready status reports, board updates, and sprint summaries with a single command.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLATFORM DASHBOARD PREVIEW -->
+    <section id="dashboard-preview" class="dashboard-preview-section" aria-labelledby="dashboard-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 id="dashboard-heading" class="section-title">Interactive Analytics Canvas</h2>
+          <p class="section-subtitle">Manage resources, track milestones, and visualize code reviews in real-time.</p>
+        </div>
+
+        <!-- Dashboard Layout Container -->
+        <div class="dashboard-mockup-app glass-panel">
+          <!-- Sidebar Mockup -->
+          <aside class="dashboard-sidebar" aria-label="Dashboard navigation menu">
+            <div class="sidebar-user">
+              <div class="user-avatar" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              </div>
+              <div class="user-info">
+                <span class="user-name">Sarah Jenkins</span>
+                <span class="user-role">Operations Lead</span>
+              </div>
+            </div>
+            <nav class="sidebar-nav">
+              <ul>
+                <li><button class="sidebar-btn active" aria-selected="true" data-tab="analytics">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9"></rect><rect x="14" y="3" width="7" height="5"></rect><rect x="14" y="12" width="7" height="9"></rect><rect x="3" y="16" width="7" height="5"></rect></svg>
+                  <span>Analytics Grid</span>
+                </button></li>
+                <li><button class="sidebar-btn" aria-selected="false" data-tab="tasks">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                  <span>Active Tasks</span>
+                </button></li>
+              </ul>
+            </nav>
+          </aside>
+
+          <!-- Main Dashboard Content Panel -->
+          <div class="dashboard-main">
+            <!-- Header elements of the mock dashboard -->
+            <div class="dashboard-main-header">
+              <h3 id="dashboard-tab-title">Project Analytics Overview</h3>
+              <div class="dashboard-controls">
+                <span class="pulse-indicator-wrapper" aria-hidden="true">
+                  <span class="pulse-dot"></span> Live
+                </span>
+                <!-- Tab filters for the charts -->
+                <div class="chart-timeframe-selector" role="group" aria-label="Chart timescale filters">
+                  <button class="timeframe-btn active" data-range="weekly">Weekly</button>
+                  <button class="timeframe-btn" data-range="monthly">Monthly</button>
+                  <button class="timeframe-btn" data-range="daily">Daily</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB 1: ANALYTICS TAB CONTENT -->
+            <div id="tab-analytics" class="dashboard-tab-content active">
+              <!-- Top Metrics Cards -->
+              <div class="metrics-row">
+                <div class="metric-mini-card">
+                  <span class="metric-title">Completed Workflows</span>
+                  <div class="metric-value-row">
+                    <span class="metric-value" id="workflows-metric">3,420</span>
+                    <span class="metric-trend up">+14.2%</span>
+                  </div>
+                </div>
+                <div class="metric-mini-card">
+                  <span class="metric-title">Mean Cycle Time</span>
+                  <div class="metric-value-row">
+                    <span class="metric-value" id="cycle-metric">1.8 hrs</span>
+                    <span class="metric-trend up">-23.4%</span>
+                  </div>
+                </div>
+                <div class="metric-mini-card">
+                  <span class="metric-title">Active AI Nodes</span>
+                  <div class="metric-value-row">
+                    <span class="metric-value" id="nodes-metric">142</span>
+                    <span class="metric-trend neutral">Stable</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive Chart Container -->
+              <div class="chart-container-wrapper">
+                <canvas id="dashboard-productivity-chart" aria-label="Interactive multi-axis chart showing productivity trends and workflow throughput metrics" role="img"></canvas>
+              </div>
+            </div>
+
+            <!-- TAB 2: TASKS TAB CONTENT -->
+            <div id="tab-tasks" class="dashboard-tab-content">
+              <div class="task-manager-header">
+                <h4>Dynamic Work Queue</h4>
+                <button class="btn btn-primary btn-sm" id="btn-add-task">+ Create Task</button>
+              </div>
+              <div class="task-table-wrapper">
+                <table class="task-table" id="task-list-table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Task Name</th>
+                      <th scope="col">Assigned Agent</th>
+                      <th scope="col">Priority</th>
+                      <th scope="col">Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <!-- JS populated tasks -->
+                    <tr>
+                      <td>Deploy API gateway containers</td>
+                      <td><span class="agent-tag">DevOps AI</span></td>
+                      <td><span class="priority-badge high">High</span></td>
+                      <td><span class="status-badge progress">Running</span></td>
+                    </tr>
+                    <tr>
+                      <td>Analyze security report logs</td>
+                      <td><span class="agent-tag">SecOps AI</span></td>
+                      <td><span class="priority-badge critical">Critical</span></td>
+                      <td><span class="status-badge progress">Review</span></td>
+                    </tr>
+                    <tr>
+                      <td>Optimize DB indices</td>
+                      <td><span class="agent-tag">Database AI</span></td>
+                      <td><span class="priority-badge medium">Medium</span></td>
+                      <td><span class="status-badge done">Completed</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="pricing-section" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 id="pricing-heading" class="section-title">Flexible Plans for Every Scale</h2>
+          <p class="section-subtitle">Choose the package that aligns with your development cycle. No hidden costs.</p>
+
+          <!-- Toggle Container -->
+          <div class="pricing-toggle-wrapper">
+            <span id="monthly-label" class="toggle-label active">Monthly</span>
+            <button class="pricing-toggle-switch" aria-labelledby="monthly-label yearly-label" aria-checked="false" role="switch">
+              <span class="slider-btn"></span>
+            </button>
+            <span id="yearly-label" class="toggle-label">Yearly <span class="discount-badge">Save 20%</span></span>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Starter Plan -->
+          <article class="pricing-card glass-card">
+            <div class="pricing-header">
+              <h3 class="plan-name">Starter</h3>
+              <p class="plan-desc">For early-stage startups and independent developers.</p>
+              <div class="plan-price">
+                <span class="price-symbol">$</span>
+                <span class="price-val" data-monthly="49" data-yearly="39">49</span>
+                <span class="price-period">/ mo</span>
+              </div>
+            </div>
+            <hr class="card-divider">
+            <ul class="plan-features">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>5 Active Workspaces</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Basic AI Task Allocation</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>2,000 Automations / mo</span>
+              </li>
+              <li class="disabled">
+                <svg class="cross-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Predictive Analytics</span>
+              </li>
+              <li class="disabled">
+                <svg class="cross-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Dedicated Success Manager</span>
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Get Started</a>
+          </article>
+
+          <!-- Business Plan -->
+          <article class="pricing-card glass-card">
+            <div class="pricing-header">
+              <h3 class="plan-name">Business</h3>
+              <p class="plan-desc">For fast-growing squads requiring advanced scaling features.</p>
+              <div class="plan-price">
+                <span class="price-symbol">$</span>
+                <span class="price-val" data-monthly="129" data-yearly="99">129</span>
+                <span class="price-period">/ mo</span>
+              </div>
+            </div>
+            <hr class="card-divider">
+            <ul class="plan-features">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>25 Active Workspaces</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Advanced AI Task Allocation</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>15,000 Automations / mo</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Predictive Analytics</span>
+              </li>
+              <li class="disabled">
+                <svg class="cross-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                <span>Dedicated Success Manager</span>
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block">Get Started</a>
+          </article>
+
+          <!-- Enterprise AI Plan (Recommended) -->
+          <article class="pricing-card recommended glass-card">
+            <div class="recommended-badge">Recommended</div>
+            <div class="pricing-header">
+              <h3 class="plan-name text-accent">Enterprise AI</h3>
+              <p class="plan-desc">For large teams demanding custom agent orchestration and maximum security.</p>
+              <div class="plan-price">
+                <span class="price-symbol">$</span>
+                <span class="price-val" data-monthly="349" data-yearly="279">349</span>
+                <span class="price-period">/ mo</span>
+              </div>
+            </div>
+            <hr class="card-divider">
+            <ul class="plan-features">
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Unlimited Workspaces</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Custom AI Agent Fine-Tuning</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Unlimited Automations</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Enterprise SLA & Predictives</span>
+              </li>
+              <li>
+                <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Dedicated Success Manager</span>
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">Unlock Enterprise AI</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials" class="testimonials-section" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 id="testimonials-heading" class="section-title">Validated by Operations Leaders</h2>
+          <p class="section-subtitle">See how forward-thinking directors and engineering teams scale productivity.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Card 1 -->
+          <figure class="testimonial-card glass-card">
+            <div class="rating-stars" aria-label="5 out of 5 stars">
+              <span class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span>
+            </div>
+            <blockquote>
+              <p>"FlowSphere AI has transformed how we manage sprints. The AI backlog prioritization saved our engineers roughly 8 hours every week during planning cycles."</p>
+            </blockquote>
+            <figcaption class="author-info">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Portrait of Amanda Chen" class="author-img" loading="lazy">
+              <div>
+                <span class="author-name">Amanda Chen</span>
+                <span class="author-role">Director of Engineering, CloudCore</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Card 2 -->
+          <figure class="testimonial-card glass-card">
+            <div class="rating-stars" aria-label="5 out of 5 stars">
+              <span class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span>
+            </div>
+            <blockquote>
+              <p>"The predictive dashboards are incredibly reliable. Bottleneck forecasting allowed us to reallocate tasks before team members hit operational burnout."</p>
+            </blockquote>
+            <figcaption class="author-info">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Portrait of Marcus Vance" class="author-img" loading="lazy">
+              <div>
+                <span class="author-name">Marcus Vance</span>
+                <span class="author-role">VP of Product, DevFlow</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <!-- Card 3 -->
+          <figure class="testimonial-card glass-card">
+            <div class="rating-stars" aria-label="5 out of 5 stars">
+              <span class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span><span class="star-filled">★</span>
+            </div>
+            <blockquote>
+              <p>"The multi-agent workflow trigger system feels like magic. We've automated our entire code review-to-release lifecycle with simple custom recipes."</p>
+            </blockquote>
+            <figcaption class="author-info">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80" alt="Portrait of Elena Rostova" class="author-img" loading="lazy">
+              <div>
+                <span class="author-name">Elena Rostova</span>
+                <span class="author-role">COO, Voxel Labs</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG INSIGHTS SECTION -->
+    <section id="blog" class="blog-section" aria-labelledby="blog-heading">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 id="blog-heading" class="section-title">Engineering & Design Insights</h2>
+          <p class="section-subtitle">The latest insights on agentic scheduling, multi-agent networks, and visual automation design.</p>
+          
+          <!-- API Simulator Control (portfolio item differentiator) -->
+          <div class="api-simulator-control">
+            <span class="simulator-label">API Status Simulator:</span>
+            <button id="btn-simulate-success" class="btn btn-sm btn-outline active">Normal Fetch</button>
+            <button id="btn-simulate-error" class="btn btn-sm btn-outline">Trigger Error</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Blog Container -->
+        <div id="blog-posts-container" class="blog-grid" aria-live="polite">
+          <!-- Skeletons (rendered by default on load, then replaced) -->
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton skeleton-img"></div>
+            <div class="skeleton-content">
+              <div class="skeleton skeleton-tag"></div>
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-text"></div>
+              <div class="skeleton skeleton-text short"></div>
+            </div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton skeleton-img"></div>
+            <div class="skeleton-content">
+              <div class="skeleton skeleton-tag"></div>
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-text"></div>
+              <div class="skeleton skeleton-text short"></div>
+            </div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton skeleton-img"></div>
+            <div class="skeleton-content">
+              <div class="skeleton skeleton-tag"></div>
+              <div class="skeleton skeleton-title"></div>
+              <div class="skeleton skeleton-text"></div>
+              <div class="skeleton skeleton-text short"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & CONSULTATION FORM -->
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-text">
+          <h2 id="contact-heading" class="section-title">Initiate Custom Scaling</h2>
+          <p class="section-subtitle">Deploying on-premise, or need specialized enterprise SLAs? Speak with an AI architect today to optimize your platform architecture.</p>
+          <div class="contact-details">
+            <div class="detail-item">
+              <div class="icon-circle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div>
+                <span class="detail-label">Direct Communication</span>
+                <span class="detail-val">architects@flowsphere.ai</span>
+              </div>
+            </div>
+            <div class="detail-item">
+              <div class="icon-circle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              </div>
+              <div>
+                <span class="detail-label">Mainquarters</span>
+                <span class="detail-val">One Infinite Loop, San Francisco, CA</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Consultation Form Card -->
+        <div class="contact-card glass-panel">
+          <form id="consultation-form" novalidate aria-describedby="form-instructions">
+            <p id="form-instructions" class="sr-only">Please fill in the consultation form to schedule a talk. All fields are required except Phone.</p>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="name" placeholder="John Doe" required aria-required="true">
+                <span class="form-error-msg" id="name-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-grid-fields">
+              <div class="form-group">
+                <label for="contact-email">Corporate Email <span class="required" aria-hidden="true">*</span></label>
+                <input type="email" id="contact-email" name="email" placeholder="john@company.com" required aria-required="true">
+                <span class="form-error-msg" id="email-error" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-phone">Phone Number</label>
+                <input type="tel" id="contact-phone" name="phone" placeholder="+1 (555) 123-4567">
+                <span class="form-error-msg" id="phone-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-company">Company Name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="contact-company" name="company" placeholder="Acme Inc." required aria-required="true">
+                <span class="form-error-msg" id="company-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-message">Consultation Requirements <span class="required" aria-hidden="true">*</span></label>
+                <textarea id="contact-message" name="message" rows="4" placeholder="Tell us about your team size and scaling goals..." required aria-required="true"></textarea>
+                <span class="form-error-msg" id="message-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg" id="btn-submit-form">
+              <span>Request Consultation Session</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Notification Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="assertive" aria-atomic="true"></div>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo-link" aria-label="FlowSphere AI Home">
+          <svg class="logo-icon" width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="url(#footer-logo-grad)"/>
+            <circle cx="16" cy="16" r="8" fill="white"/>
+            <defs>
+              <linearGradient id="footer-logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366F1"/>
+                <stop offset="1" stop-color="#EC4899"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="logo-text">FlowSphere<span class="text-accent">AI</span></span>
+        </a>
+        <p class="footer-desc">Advanced multi-agent orchestration platforms built for developer productivity and engineering velocity.</p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#dashboard-preview">Platform Demo</a></li>
+            <li><a href="#pricing">Pricing Plans</a></li>
+            <li><a href="#">SLA Status</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#blog">Engineering Insights</a></li>
+            <li><a href="#">API Integrations</a></li>
+            <li><a href="#">SaaS Documentation</a></li>
+            <li><a href="#">Whitepapers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Enterprise</h4>
+          <ul>
+            <li><a href="#contact">Consulting Services</a></li>
+            <li><a href="#">Compliance & Security</a></li>
+            <li><a href="#">Self-Hosting</a></li>
+            <li><a href="#">Partner Network</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 FlowSphere AI Inc. All rights reserved. Built with premium custom styles for enterprise portfolios.</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="FlowSphere AI on GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+        <a href="#" aria-label="FlowSphere AI on LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+        <a href="#" aria-label="FlowSphere AI on Twitter">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main scripts -->
+  <script src="assets/js/theme.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/dashboard.js" defer></script>
+  <script src="assets/js/blog.js" defer></script>
+  <script src="assets/js/form.js" defer></script>
+</body>
+</html>
